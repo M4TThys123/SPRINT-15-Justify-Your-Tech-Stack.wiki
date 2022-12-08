@@ -1,1 +1,2 @@
-cms
+# Waarom weer `Prismic.io`
+Ik ben begonnen met het gebruiken van `Prismic.io` in sprint 13, dat was ook mijn eerste aanraking met een CMS. Ook al had ik nog geen voor kennis van content management systemen had ik de basics al onder de knie na 3 weken. In de sprint 14 kwam ik er voor mijzelf achter wat er zo handig is aan die CMS. Je kunt al je content, images in een overzichtelijk systeem zetten waar jij of de opdracht gever altijd bij kan. Daarnaast kun je vie die CMS content aanpassen en verwijderen. Na spint 14 had ik al veel geleerd maar merkte aan het werk van studenten dat ik nog meer kan leren. Daarom heb ik ervoor gekozen om weer te gaan werken met `Prismic.io`.
