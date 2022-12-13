@@ -5,6 +5,16 @@ Voor mijn onderzoek ga ik kijken naar een 3 verschillende invalshoeken van versc
 2. [👨‍💻 Developer eXperience (DX)](https://github.com/M4TThys123/SPRINT-15-Justify-Your-Tech-Stack/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-Developer-eXperience-(DX))
 3. [💾 Content Management eXperience (CMX)](https://github.com/M4TThys123/SPRINT-15-Justify-Your-Tech-Stack/wiki/%F0%9F%92%BE-Content-Management-eXperience-(CMX))
 
+# Mijn leerproces
+Vooraf aan deze sprint was ik al in een cursus gedoken over het werken met `React`. Ik ben erg dyslectische en ik heb gemerkt dat een grote `React` documentatie door lezen niet voor mij werkt.
+
+Daarom heb ik mijn eigen manier van code leren ontwikkeld. Deze bestaat voornamelijk uit:
+* Bekijken van Tutorial video's. Nu had ik een cursus gevonden met een 2.5 uur react crash course en een project die je kunt maken om te oefenen.
+* Op basis van die video documenteer ik voormijzelf wat er belangerijk is en welke dingen ik de volgende keer weer kan gebruiken.
+* Vervolgens ga ik werken aan een project en gebruik ik mijn kennis met de documentatie.
+
+Op deze manier leer ik van een video, maak een eigen documentatie en pas ik het toe op een project.
+
 # Uitgekozen stack
 * `React` Framework
 * `Prismic.io` als Content Management Systeem
