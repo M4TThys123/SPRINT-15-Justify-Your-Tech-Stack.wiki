@@ -18,3 +18,6 @@ Op deze manier leer ik van een video, maak een eigen documentatie en pas ik het 
 # Uitgekozen stack
 * `React` Framework
 * `Prismic.io` als Content Management Systeem
+
+## Toelichting
+Ik heb mijn keuze gebaseerd op een aantal factoren. Ik had vooraf aan deze opdracht al 5 uur in react zitten en al enkele voorkennis. Daarnaast heb ik een goede bron waar ik mijn informatie vandaan kan halen. Tevens weet ik dat `React` het meest populaire framework is en ik wil weten waarom en of het wel zo fijn is als iedereen denk. En tenslotte wordt er in het frontend werk gebied veel gevraagd om react developers, dus leek het verstandig om dit te leren.
